@@ -1,14 +1,14 @@
 # Sofle Hybrid German
 
-## German keymap
-With Mouse & Numbers layer.Is based on master. Date: 06.11.2026
+## German keymap - QWERTZ
+With Mouse & Numbers layer. Is based on master. Date: 28.11.2026
 
 `With Mouse & Numbers layer `  
 `Based on master`  
-`Date: 06.10.2026`  
+`Date: 28.11.2026`  
 
 
-![Default Keymap](keymap-drawer/DE_sofle_ergomech.svg)
+![Default Keymap](keymap-drawer/sofle_ergomech.svg)
 
 ## Die keys die für Deutsche Tastatur simulation
 
@@ -67,9 +67,9 @@ With Mouse & Numbers layer.Is based on master. Date: 06.11.2026
 ## German keymap
 With Mouse & Numbers layer 
 Based on master
-Date: 06.11.2026
+Date: 28.11.2026
 
-![Default Keymap](keymap-drawer/DE_sofle_ergomech.svg)
+![Default Keymap](keymap-drawer/DE_Default_sofle_ergomech.svg)
 
 
 # Sofle Hybrid Keyboard Firmware
