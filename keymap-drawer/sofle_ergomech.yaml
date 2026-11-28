@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: sofle_ergomech}
 layers:
   default: ['`', '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '-', ESC, Q, W, E, R, T, Y, U, I, O, P, BSPC, TAB, A, S, D, F, G, H, J, K, L, ;, '''', LSHFT, Z,
-    X, C, V, B, N, M, ',', ., /, RSHFT, MUTE, NUBS, LALT, LCTRL, lower, RET, SPACE, raise, RCTRL, RALT, RGUI, RET, '&mmv MOVE_RIGHT', '&mmv MOVE_UP', '&mmv MOVE_LEFT',
+    X, C, V, B, N, M, ',', ., /, RSHFT, MUTE, LGUI, LALT, LCTRL, lower, RET, SPACE, raise, RCTRL, RALT, NUBS, RET, '&mmv MOVE_RIGHT', '&mmv MOVE_UP', '&mmv MOVE_LEFT',
     '&mmv MOVE_DOWN']
   lower:
   - '&studio_unlock'
@@ -53,7 +53,7 @@ layers:
   - \
   - RSHFT
   - MUTE
-  - NUBS
+  - LGUI
   - LALT
   - LCTRL
   - {type: held}
@@ -62,7 +62,7 @@ layers:
   - {t: ▽, type: trans}
   - RCTRL
   - RALT
-  - RGUI
+  - NUBS
   - RET
   - '&mmv MOVE_RIGHT'
   - '&mmv MOVE_UP'
@@ -118,7 +118,7 @@ layers:
   - ''
   - RSHFT
   - MUTE
-  - NUBS
+  - LGUI
   - LALT
   - LCTRL
   - {t: ▽, type: trans}
@@ -127,7 +127,7 @@ layers:
   - {type: held}
   - RCTRL
   - RALT
-  - RGUI
+  - NUBS
   - RET
   - '&mmv MOVE_RIGHT'
   - '&mmv MOVE_UP'
