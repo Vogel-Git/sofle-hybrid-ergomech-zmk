@@ -1,77 +1,3 @@
-# Sofle Hybrid German
-
-## German keymap - QWERTZ
-With Mouse & Numbers layer. Is based on master. Date: 28.11.2026
-
-`With Mouse & Numbers layer `  
-`Based on master`  
-`Date: 28.11.2026`  
-
-
-![Default Keymap](keymap-drawer/sofle_ergomech.svg)
-
-## Die keys die für Deutsche Tastatur simulation
-
-
-#### default_layer
-| default       | EN     | DE     |
-|:--------------|:-------|:-------|
-| &kp GRAVE     | `      | ^      |
-| &kp Y         | Y      | Z      |
-| &kp Z         | Z      | Y      |
-| &kp MINUS     |        | ß      |
-| &kp SEMI      | ;      | Ö      |
-| &kp SQT       | '      | Ä      |
-| &kp FSLH      | /      | -      |
-| &kp NUBS      | < > \| | < > \| |
-
-
-#### lower_layer
-| lower         | EN     | DE     |
-|:--------------|:-------|--------|
-| &kp AT        | @      | "      |
-| &kp HASH      | #      | §      |
-| &kp CARET     | ^      | &      |
-| &kp AMPS      | &      | /      |
-| &kp ASTRK     | *      | (      |
-| &kp LPAR      | (      | )      |
-| &kp RPAR      | )      | =      |
-| &kp PIPE      | '      | \|     |
-| &kp NUBS      | < > \| | < > \| |
-| &kp EQUAL     | =      | ´      |
-| &kp MINUS     | -      | ß      |
-| &kp PLUS      | +      | `      |
-| &kp LBRC      | {      | Ü      |
-| &kp RBRC      | }      | *      |
-| &kp LBKT      | [      | ü      |
-| &kp SEMI      | ;      | ö      |
-| &kp COLON     | :      | Ö      |
-| &kp BSLH      | \      | #      |
-
-
-#### raise_layer
-| raise         | EN     | DE     | 
-|---------------|--------|--------|
-| &kp RA(N7)    |        | {      |
-| &kp RA(N8)    |        | [      |
-| &kp RA(N9)    |        | ]      |
-| &kp RA(N0)    |        | }      |
-| &kp RA(RBKT)  |        | ~      |
-| &kp RBKT      |        | + * ~  |
-| &kp LBKT      |        | ü      |
-
-
-################################################################################################################################################
-# Sofle Hybrid German
-
-## German keymap
-With Mouse & Numbers layer 
-Based on master
-Date: 28.11.2026
-
-![Default Keymap](keymap-drawer/DE_Default_sofle_ergomech.svg)
-
-
 # Sofle Hybrid Keyboard Firmware
 
 [![Build Status](../../actions/workflows/build.yml/badge.svg)](../../actions)
@@ -94,7 +20,7 @@ The Ergomech Sofle Hybrid Wireless uses a Nice!Nano microcontroller and runs the
 
 ## Default keymap
 The default keymap of this keyboard can be found here:
-![Default Keymap](./keymap-drawer/sofle_ergomech.svg)
+![Default Keymap](./keymap-drawer/EN_Default_sofle_ergomech.svg)
 
 ## Flashing the Sofle Hybrid
 The ZMK cli tool would typically have you step through several questions to generate the necessary code to flash the firmware then upload it to a new repository on GitHub.
