@@ -32,11 +32,16 @@ With Mouse & Numbers layer. Is based on master. Date: 29.11.2026
 
 
 ## German keymap - QWERTZ  Keti´s layout
-
-`With Mouse & Numbers layer `  
-`Based on master`  
-`Date: 29.11.2026`  
-
+ 
+- German Layout
+- With Mouse & Numbers layer
+- Based on master
+- **&ext_power EP_TOG**
+  - &ext_power EP_TOG replaced with &none  
+    to prevent accidental external power shutoff.  
+    **Warning:** Once external power is disabled,    
+    the state persists across reboots. Restoring it requires reflashing the firmware.
+- Date: 29.11.2026
 
 ![Default Keymap](keymap-drawer/sofle_ergomech.svg)
 
